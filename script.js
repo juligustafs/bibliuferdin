@@ -6,7 +6,7 @@ const translations = {
     navLinks: "Hlekkir",
     navPhotos: "Myndir",
     eyebrow: "Biblían á talmáli",
-    heroTitle: "Orð Guðs talað til ungs fólks",
+    heroTitle: "Ævintýraleg ferð um Orð Guðs",
     heroText: "Ferðalag í gegnum Biblíuna, einn kafla í einu, á einföldu og lifandi máli.",
     listenAction: "Hlusta og fylgjast með",
     learnAction: "Kynna mér verkið",
