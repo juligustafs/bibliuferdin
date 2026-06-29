@@ -13,7 +13,7 @@ const translations = {
     workKicker: "Verkefnið",
     workTitle: "Biblíuferðin fyrir daglegt líf",
     workBodyOne: "Í nóvember 2023 hitti ég Jesú. Ég gaf honum líf mitt og í kjölfarið las ég Biblíuna á 280 dögum.",
-    workBodyTwo: "Í dag er Biblían eins og Biblíuferðin fyrir mig sem fyllir mig af lífi. Ég hef hitt marga sem langar að lesa Biblíuna en eiga erfitt með að skilja tungumálið sem hún er á.",
+    workBodyTwo: "Í dag er Biblían dagleg uppspretta andlegrar næringar í mínu lífi. Ég hef hitt marga sem langar að lesa Biblíuna en eiga erfitt með að skilja tungumálið sem hún er á.",
     workBodyThree: "Þess vegna ákvað ég að tala út Biblíuna út frá grunntextanum og því sem orðið talar til mín. Hver þáttur fjallar um einn kafla í Biblíunni.",
     featureOneTitle: "Einn kafli",
     featureOneText: "Hver þáttur fylgir einum kafla svo ferðalagið verði skýrt, einfalt og auðvelt að halda áfram.",
