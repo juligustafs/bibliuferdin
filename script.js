@@ -23,7 +23,7 @@ const translations = {
     featureThreeText: "Þættirnir tengja grunntextann við það sem Guð talar inn í daglegt líf.",
     aboutKicker: "Um mig",
     aboutTitle: "Ég vil hjálpa fólki að heyra orðið skýrt",
-    aboutBody: "Ég er fylgjandi Jesú og hef fundið hvernig Biblían getur orðið lifandi næring fyrir hjarta, huga og daglegt líf. Þetta verkefni er boð til þeirra sem vilja nálgast Biblíuna án þess að týnast í erfiðu tungumáli.",
+    aboutBody: "Ég er manneskja sem hef upplifað að Biblían er traustur grunnur til að byggja líf sitt á. Orð Guðs nærir allt lífið og gefur því lit. Hún er besti leiðarvísirinn til að byggja upp gott og innihaldsríkt líf. Guð hefur í gegnum orð sitt leyst mig frá neikvæðum hlutum eins og þunglyndi, kvíða o.fl. Þetta er ástæðan fyrir því að ég vil bjóða þér með í þetta lífsbreytandi ferðalag og segi því: Velkomin(n) með í ferð!",
     linksKicker: "Fylgstu með",
     linksTitle: "Hlekkir",
     spotifyTitle: "Spotify podcast",
